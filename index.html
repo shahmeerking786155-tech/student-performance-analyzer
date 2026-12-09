@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Performance Analyzer</title>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <main class="panel">
+
+        <h1>Student Performance Analyzer</h1>
+
+        <p>Predict Math Score</p>
+
+        <label for="reading">Reading Score (0-100)</label>
+        <input type="number" id="reading" min="0" max="100"
+               placeholder="Enter Reading Score">
+
+        <label for="writing">Writing Score (0-100)</label>
+        <input type="number" id="writing" min="0" max="100"
+               placeholder="Enter Writing Score">
+
+        <button id="predict">Predict Math Score</button>
+
+        <p id="result"></p>
+        <p id="error"></p>
+
+    </main>
+
+    <script src="./script.js"></script>
+
+</body>
+</html>
